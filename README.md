@@ -428,6 +428,7 @@ Note: Google's free Gemini Code Assist for individuals and Gemini CLI consumer a
 | [Raycast](https://www.raycast.com/) | macOS | Freemium | Launcher with developer extensions |
 | [Rectangle](https://rectangleapp.com/) | macOS | OSS | Window snapping |
 | [PowerToys](https://github.com/microsoft/PowerToys) | Windows | OSS | FancyZones, launcher, many utilities |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Windows, macOS | OSS | Local-first desktop workspace for coordinating AI agents on project files and reviewable reports. Model usage may cost extra. |
 
 ---
 
