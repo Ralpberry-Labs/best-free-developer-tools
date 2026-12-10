@@ -410,6 +410,7 @@ Note: Google's free Gemini Code Assist for individuals and Gemini CLI consumer a
 | [regex101](https://regex101.com/) | Build, test and explain regular expressions |
 | [CyberChef](https://gchq.github.io/CyberChef/) | Base64, hashing, encoding, decoding and data recipes |
 | [jwt.io](https://jwt.io/) | Decode and inspect JWTs (do not paste production secrets) |
+| [BestJSON](https://bestjson.com/) | Free browser JSON formatter, validator and diff; formatting preserves original number tokens |
 | [transform.tools](https://transform.tools/) | Convert JSON to TypeScript, Go structs, Zod schemas and more |
 | [crontab.guru](https://crontab.guru/) | Explain cron expressions |
 | [explainshell](https://explainshell.com/) | Explain each part of a shell command |
