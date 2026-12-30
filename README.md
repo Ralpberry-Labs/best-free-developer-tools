@@ -310,6 +310,7 @@ Small open-source tools that save minutes every day.
 | [act](https://github.com/nektos/act) | OSS | Test workflows locally before pushing |
 | [pre-commit](https://pre-commit.com/) | OSS | Catch problems before CI |
 | [Dependabot](https://docs.github.com/en/code-security/dependabot) | Free on GitHub | Automatic dependency update PRs |
+| [Zipline](https://zipline.fast/pricing) | Free tier: 12,000 vCPU-minutes every month, no card needed (checked 2026-12-28) | Runs GitHub Actions jobs on hosted Linux machines when the included minutes are not enough |
 
 ---
 
